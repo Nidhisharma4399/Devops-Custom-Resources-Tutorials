@@ -1,0 +1,8 @@
+apiVersion: demo.com/v1
+kind: Application
+metadata:
+  name: payment-backup
+spec:
+  appName: payment-service
+  backupSchedule: "0 2 * * *"
+  retentionDays: 30
